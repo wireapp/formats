@@ -287,7 +287,7 @@ dependencies = [
  "digest",
  "hex-literal",
  "spki",
- "x509-cert",
+ "x509-cert 0.3.1",
 ]
 
 [[package]]
@@ -318,7 +318,7 @@ dependencies = [
  "signature",
  "spki",
  "tokio",
- "x509-cert",
+ "x509-cert 0.3.1",
  "zeroize",
 ]
 
@@ -386,7 +386,7 @@ dependencies = [
  "const-oid",
  "der",
  "spki",
- "x509-cert",
+ "x509-cert 0.3.1",
 ]
 
 [[package]]
@@ -691,7 +691,7 @@ dependencies = [
  "der",
  "hex-literal",
  "spki",
- "x509-cert",
+ "x509-cert 0.3.1",
 ]
 
 [[package]]
@@ -943,7 +943,7 @@ dependencies = [
  "sha2",
  "spki",
  "whirlpool",
- "x509-cert",
+ "x509-cert 0.3.1",
  "zeroize",
 ]
 
@@ -1852,6 +1852,21 @@ dependencies = [
 [[package]]
 name = "x509-cert"
 version = "0.3.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e9f58ad685a2945c7c063f5d69b5c27105d75bb85c740380d8fc64e79a098417"
+dependencies = [
+ "const-oid",
+ "der",
+ "digest",
+ "sha1",
+ "signature",
+ "spki",
+ "tls_codec 0.4.2",
+]
+
+[[package]]
+name = "x509-cert"
+version = "0.4.0"
 dependencies = [
  "arbitrary",
  "const-oid",
@@ -1896,7 +1911,7 @@ dependencies = [
  "sha2",
  "signature",
  "spki",
- "x509-cert",
+ "x509-cert 0.3.1",
 ]
 
 [[package]]
@@ -1907,7 +1922,7 @@ dependencies = [
  "cms",
  "der",
  "hex-literal",
- "x509-cert",
+ "x509-cert 0.3.1",
 ]
 
 [[package]]
